@@ -1,0 +1,15 @@
+node_modules/
+dist/
+unpackage/
+coverage/
+pnpm-lock.yaml
+.idea/
+.vscode/
+.local/
+*.local
+*.local.*
+.env*
+!.env.example
+project.private.config.json
+
+# 若条件编译分支导致文件无法单独解析，在此处添加该文件的路径。
