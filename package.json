@@ -40,7 +40,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",
-    "test:watch": "vitest watch"
+    "test:watch": "vitest watch",
+    "prepare": "husky"
   },
   "dependencies": {
     "@dcloudio/uni-app": "3.0.0-5030920261208003",
@@ -63,6 +64,8 @@
     "vue-i18n": "^9.1.9"
   },
   "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@dcloudio/types": "^3.4.8",
     "@dcloudio/uni-automator": "3.0.0-5030920261208003",
     "@dcloudio/uni-cli-shared": "3.0.0-5030920261208003",
@@ -74,6 +77,8 @@
     "eslint": "9.39.4",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-vue": "10.6.2",
+    "husky": "9.1.7",
+    "lint-staged": "16.2.7",
     "prettier": "3.6.2",
     "typescript": "^4.9.4",
     "typescript-eslint": "8.48.1",
